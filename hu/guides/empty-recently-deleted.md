@@ -8,6 +8,7 @@ cta_label: "Fotók megnyitása →"
 lang: hu
 translated: true
 permalink: /hu/guides/empty-recently-deleted
+last_updated: 2026-07-15
 ---
 
 {{ site.data.guides['empty-recently-deleted'][page.lang].body }}

@@ -8,6 +8,7 @@ cta_label: "Photos-u açın →"
 lang: az
 translated: true
 permalink: /az/guides/empty-recently-deleted
+last_updated: 2026-07-15
 ---
 
 {{ site.data.guides['empty-recently-deleted'][page.lang].body }}

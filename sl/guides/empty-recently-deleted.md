@@ -8,6 +8,7 @@ cta_label: "Odpri Photos →"
 lang: sl
 translated: true
 permalink: /sl/guides/empty-recently-deleted
+last_updated: 2026-07-15
 ---
 
 {{ site.data.guides['empty-recently-deleted'][page.lang].body }}

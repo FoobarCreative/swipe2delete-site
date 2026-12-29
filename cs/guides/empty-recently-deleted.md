@@ -8,6 +8,7 @@ cta_label: "Otevřít Fotky →"
 lang: cs
 translated: true
 permalink: /cs/guides/empty-recently-deleted
+last_updated: 2026-07-15
 ---
 
 {{ site.data.guides['empty-recently-deleted'][page.lang].body }}

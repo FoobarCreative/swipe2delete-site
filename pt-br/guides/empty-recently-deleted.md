@@ -8,6 +8,7 @@ cta_label: "Abrir o Fotos →"
 lang: pt-br
 translated: true
 permalink: /pt-br/guides/empty-recently-deleted
+last_updated: 2026-07-15
 ---
 
 {{ site.data.guides['empty-recently-deleted'][page.lang].body }}

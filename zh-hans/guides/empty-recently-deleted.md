@@ -8,6 +8,7 @@ cta_label: "打开照片 →"
 lang: zh-hans
 translated: true
 permalink: /zh-hans/guides/empty-recently-deleted
+last_updated: 2026-07-15
 ---
 
 {{ site.data.guides['empty-recently-deleted'][page.lang].body }}

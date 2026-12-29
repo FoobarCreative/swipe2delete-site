@@ -8,6 +8,7 @@ cta_label: "Atverti Photos →"
 lang: lt
 translated: true
 permalink: /lt/guides/empty-recently-deleted
+last_updated: 2026-07-15
 ---
 
 {{ site.data.guides['empty-recently-deleted'][page.lang].body }}

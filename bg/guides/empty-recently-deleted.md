@@ -8,6 +8,7 @@ cta_label: "Отворете Снимки →"
 lang: bg
 translated: true
 permalink: /bg/guides/empty-recently-deleted
+last_updated: 2026-07-15
 ---
 
 {{ site.data.guides['empty-recently-deleted'][page.lang].body }}

@@ -8,6 +8,7 @@ cta_label: "사진 열기 →"
 lang: ko
 translated: true
 permalink: /ko/guides/empty-recently-deleted
+last_updated: 2026-07-15
 ---
 
 {{ site.data.guides['empty-recently-deleted'][page.lang].body }}

@@ -8,6 +8,7 @@ cta_label: "Abrir Fotos →"
 lang: es-419
 translated: true
 permalink: /es-419/guides/empty-recently-deleted
+last_updated: 2026-07-15
 ---
 
 {{ site.data.guides['empty-recently-deleted'][page.lang].body }}

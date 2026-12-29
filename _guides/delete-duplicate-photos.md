@@ -7,6 +7,8 @@ cta_label: "Open Photos →"
 date: 2026-07-13
 last_updated: 2026-07-13
 item_id: "delete_duplicate_photos"
+noindex: true
+sitemap: false
 redirect_from:
   - /guides/delete-duplicate-photos/
 related:

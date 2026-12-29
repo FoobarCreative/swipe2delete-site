@@ -13,6 +13,7 @@
 	{% if meta_description == nil or meta_description == '' %}{% if page.url == '/' %}{% assign meta_description = localized_description %}{% else %}{% capture meta_description %}{{ page.title }} for {{ site.app_name | default: site.page_title }}.{% endcapture %}{% endif %}{% endif %}
 	<meta name="description" content="{{ meta_description | strip_newlines | strip }}">
 	<link rel="canonical" href="{{ page.url | absolute_url }}">
+	{% if page.noindex %}<meta name="robots" content="noindex, follow">{% endif %}
 	{% if page.translated %}
 	<!-- Language alternates -->
 	{% assign i18n_suffix = page.url %}

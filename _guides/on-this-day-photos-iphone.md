@@ -4,6 +4,7 @@ short_title: "On This Day Photos"
 description: "iPhone has no On This Day album, but it does show photos from past years in Memories, Featured Photos and the Photos widget. Here's where to find them."
 settings_url: "photos-redirect://"
 cta_label: "Open Photos →"
+published: false
 date: 2026-12-29
 last_updated: 2026-12-29
 item_id: "on_this_day"

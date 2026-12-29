@@ -4,6 +4,7 @@ short_title: "Delete Photos on iPad"
 description: "Deleting photos on iPad is easy. Deleting them on iPad only is the tricky part. Here's how to do both, and how iCloud Photos decides what happens on your iPhone."
 settings_url: "photos-redirect://"
 cta_label: "Open Photos →"
+published: false
 date: 2026-12-29
 last_updated: 2026-12-29
 item_id: "delete_photos_ipad"
@@ -36,7 +37,7 @@ What surprises people is iCloud Photos. If it's on for both devices with the sam
 
 1. Open the **Photos** app.
 2. Tap **Select**.
-3. Tap the photos you want to delete, or slide your finger across them to select many at once. See [how to select multiple photos](/guides/select-multiple-photos-iphone){:target="_self"}. The gesture is the same on iPad.
+3. Tap the photos you want to delete, or slide your finger across them to select many at once. See {% include guide-link.html slug="select-multiple-photos-iphone" text="how to select multiple photos" %}. The gesture is the same on iPad.
 4. Tap the **trash** button and confirm.
 5. [Empty Recently Deleted](/guides/empty-recently-deleted){:target="_self"} to free the space now.
 
@@ -50,7 +51,7 @@ Go to **Settings → your name → iCloud → Photos** on the iPad. If sync is o
 2. Turn off **Sync this iPad** (on older iPadOS, **iCloud Photos**).
 3. Choose **Remove from iPad** to clear everything that came from iCloud, or **Download Photos and Videos** to keep a local copy you can then trim.
 
-After that, deletes on the iPad don't touch your iPhone or iCloud. For the same steps on iPhone, see [how to delete photos from iPhone but not iCloud](/guides/delete-photos-iphone-not-icloud){:target="_self"}.
+After that, deletes on the iPad don't touch your iPhone or iCloud. For the same steps on iPhone, see {% include guide-link.html slug="delete-photos-iphone-not-icloud" text="how to delete photos from iPhone but not iCloud" %}.
 
 ## Free iPad storage without deleting
 

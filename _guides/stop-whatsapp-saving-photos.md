@@ -2,6 +2,7 @@
 title: "How to Stop WhatsApp Saving Photos to Your iPhone Camera Roll"
 short_title: "Stop WhatsApp Saving Photos"
 description: "WhatsApp can save every photo from every group chat to your iPhone. Turn it off for all chats or just one, then clear out what's already been saved."
+published: false
 date: 2026-12-29
 last_updated: 2026-12-29
 item_id: "stop_whatsapp_saving"
@@ -54,7 +55,7 @@ You can also do the opposite: keep the global setting off and choose **Always** 
 
 1. Open the **Photos** app and go to your albums.
 2. Open the **WhatsApp** album.
-3. Tap **Select**, then select what you want to delete. See [how to select multiple photos on iPhone](/guides/select-multiple-photos-iphone){:target="_self"}.
+3. Tap **Select**, then select what you want to delete. See {% include guide-link.html slug="select-multiple-photos-iphone" text="how to select multiple photos on iPhone" %}.
 4. Tap the **trash** button.
 
 Deleting from Photos doesn't delete anything from your chats. When you're done, [empty Recently Deleted](/guides/empty-recently-deleted){:target="_self"} to get the storage back.

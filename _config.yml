@@ -161,6 +161,7 @@ exclude:
   - README.md
   - CNAME  
   - CLAUDE.md
+  - PUBLISH_QUEUE.md
   - _pages/changelog.md
 
 include:

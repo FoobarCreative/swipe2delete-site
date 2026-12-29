@@ -4,6 +4,7 @@ short_title: "Delete All Photos"
 description: "There's no Delete All button in Photos, but you can still select your whole library in seconds. Back up first, then follow these steps, including what happens with iCloud."
 settings_url: "photos-redirect://"
 cta_label: "Open Photos →"
+published: false
 date: 2026-12-29
 last_updated: 2026-12-29
 item_id: "delete_all_photos"
@@ -40,7 +41,7 @@ If you want to keep the photos somewhere, copy them off first:
 - **To a Windows PC:** connect the iPhone and import with the **Photos** app in Windows.
 - **To another cloud service:** Google Photos, Dropbox and others can upload your library before you delete it.
 
-If you want the photos to stay in iCloud and only leave your iPhone, don't follow this guide. See [how to delete photos from your iPhone but not iCloud](/guides/delete-photos-iphone-not-icloud){:target="_self"} instead.
+If you want the photos to stay in iCloud and only leave your iPhone, don't follow this guide. See {% include guide-link.html slug="delete-photos-iphone-not-icloud" text="how to delete photos from your iPhone but not iCloud" %} instead.
 
 ## Delete all photos
 
@@ -50,7 +51,7 @@ If you want the photos to stay in iCloud and only leave your iPhone, don't follo
 4. Tap **Select All** if you see it. If not, touch the most recent photo and slide your finger left and then up toward the top of the screen. Keep holding near the top edge and the grid scrolls and keeps selecting.
 5. Tap the **trash** button and confirm.
 
-See [how to select multiple photos on iPhone](/guides/select-multiple-photos-iphone){:target="_self"} if the slide gesture doesn't select what you expect.
+See {% include guide-link.html slug="select-multiple-photos-iphone" text="how to select multiple photos on iPhone" %} if the slide gesture doesn't select what you expect.
 
 ## Free the storage
 

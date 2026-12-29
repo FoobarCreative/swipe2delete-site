@@ -56,9 +56,9 @@ If you use iCloud Photos, your library syncs, so **deleting photos on your iPhon
 
 Start with the things nobody needs to keep:
 
-- **Screenshots.** Most were useful for a minute. See [how to delete screenshots on iPhone](/guides/delete-screenshots-iphone){:target="_self"}.
-- **Videos.** One minute of 4K video can use several hundred megabytes. See [how to find and delete videos](/guides/delete-videos-iphone){:target="_self"}.
-- **Saved WhatsApp photos.** Group chats fill a camera roll quietly. See [how to stop WhatsApp saving photos](/guides/stop-whatsapp-saving-photos){:target="_self"}.
+- **Screenshots.** Most were useful for a minute. See {% include guide-link.html slug="delete-screenshots-iphone" text="how to delete screenshots on iPhone" %}.
+- **Videos.** One minute of 4K video can use several hundred megabytes. See {% include guide-link.html slug="delete-videos-iphone" text="how to find and delete videos" %}.
+- **Saved WhatsApp photos.** Group chats fill a camera roll quietly. See {% include guide-link.html slug="stop-whatsapp-saving-photos" text="how to stop WhatsApp saving photos" %}.
 - **Everything else, one month at a time.** The [month by month method](/guides/clean-camera-roll){:target="_self"} gets a big library done in short sessions.
 
 ## 3. Empty Recently Deleted

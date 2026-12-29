@@ -4,6 +4,7 @@ short_title: "Delete Albums"
 description: "Deleting an album on iPhone removes the album, not the photos in it. Here's how to delete albums, which ones you can't delete, and how to delete the photos too."
 settings_url: "photos-redirect://"
 cta_label: "Open Photos →"
+published: false
 date: 2026-12-29
 last_updated: 2026-12-29
 item_id: "delete_albums"
@@ -45,7 +46,7 @@ You can also touch and hold an album and tap **Delete Album**.
 ## Delete the photos in an album
 
 1. Open the album.
-2. Tap **Select**, then **Select All**. Or select only some photos. See [how to select multiple photos on iPhone](/guides/select-multiple-photos-iphone){:target="_self"}.
+2. Tap **Select**, then **Select All**. Or select only some photos. See {% include guide-link.html slug="select-multiple-photos-iphone" text="how to select multiple photos on iPhone" %}.
 3. Tap the **trash** button.
 4. Choose **Delete** (from your whole library), not **Remove from Album** (which only takes them out of the album).
 
@@ -53,7 +54,7 @@ Then delete the empty album if you don't need it, and [empty Recently Deleted](/
 
 ## Albums apps make
 
-Apps like WhatsApp, Instagram and editing apps often create their own album. Deleting the album is fine. The app may create it again next time it saves a photo. To stop WhatsApp adding photos, see [how to stop WhatsApp saving photos](/guides/stop-whatsapp-saving-photos){:target="_self"}.
+Apps like WhatsApp, Instagram and editing apps often create their own album. Deleting the album is fine. The app may create it again next time it saves a photo. To stop WhatsApp adding photos, see {% include guide-link.html slug="stop-whatsapp-saving-photos" text="how to stop WhatsApp saving photos" %}.
 
 ## Albums you can't delete
 

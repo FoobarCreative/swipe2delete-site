@@ -4,6 +4,7 @@ short_title: "Select Multiple Photos"
 description: "Stop tapping photos one at a time. Here's the drag gesture that selects whole rows and months in the iPhone Photos app, plus Select All and how to deselect."
 settings_url: "photos-redirect://"
 cta_label: "Open Photos →"
+published: false
 date: 2026-12-29
 last_updated: 2026-12-29
 item_id: "select_multiple_photos"
@@ -55,7 +56,7 @@ Albums, including Recents, Screenshots and Videos, also have a Select All button
 
 With photos selected, the bottom bar lets you **share**, **delete**, **add to an album** or **hide** them, and the **⋯** menu has more options such as **Duplicate** and **Copy**. If you delete, the photos go to **Recently Deleted** for 30 days. [Empty it](/guides/empty-recently-deleted){:target="_self"} to free the space.
 
-For deleting a whole album at once, see [how to delete screenshots on iPhone](/guides/delete-screenshots-iphone){:target="_self"} or [how to delete all photos from your iPhone](/guides/delete-all-photos-iphone){:target="_self"}.
+For deleting a whole album at once, see {% include guide-link.html slug="delete-screenshots-iphone" text="how to delete screenshots on iPhone" %} or {% include guide-link.html slug="delete-all-photos-iphone" text="how to delete all photos from your iPhone" %}.
 
 ## How Swipe2delete helps
 

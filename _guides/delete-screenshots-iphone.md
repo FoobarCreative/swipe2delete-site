@@ -4,6 +4,7 @@ short_title: "Delete Screenshots"
 description: "Your iPhone keeps every screenshot in its own album. Here's how to find it, delete all your screenshots at once, or go through them and keep the few you need."
 settings_url: "photos-redirect://"
 cta_label: "Open Photos →"
+published: false
 date: 2026-12-29
 last_updated: 2026-12-29
 item_id: "delete_screenshots"
@@ -50,7 +51,7 @@ Deleting everything at once is fast, but some screenshots are worth keeping: a r
 2. Tap each screenshot you want to delete. To select a run of them, touch one and slide your finger across the row and down.
 3. Tap the **trash** button.
 
-For a long album, sliding to select is much faster than tapping each one. See [how to select multiple photos on iPhone](/guides/select-multiple-photos-iphone){:target="_self"} for the full technique.
+For a long album, sliding to select is much faster than tapping each one. See {% include guide-link.html slug="select-multiple-photos-iphone" text="how to select multiple photos on iPhone" %} for the full technique.
 
 ## Get the storage back
 

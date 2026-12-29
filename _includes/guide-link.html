@@ -1,0 +1,8 @@
+{%- comment -%}
+Link to a guide only when it is published; otherwise print the text alone.
+Usage: {% include guide-link.html slug="delete-videos-iphone" text="how to find and delete videos" %}
+Lets queued guides (published: false) be linked from live pages without broken links.
+{%- endcomment -%}
+{%- capture gl_url %}/guides/{{ include.slug }}{% endcapture -%}
+{%- assign gl_doc = site.guides | where: "url", gl_url | first -%}
+{%- if gl_doc -%}<a href="{{ gl_url | relative_url }}" target="_self">{{ include.text }}</a>{%- else -%}{{ include.text }}{%- endif -%}

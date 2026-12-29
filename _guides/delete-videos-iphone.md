@@ -4,6 +4,7 @@ short_title: "Delete Videos"
 description: "Videos use far more storage than photos. Here's how to see all your videos in one place, check how big each one is, and delete the ones you don't need."
 settings_url: "photos-redirect://"
 cta_label: "Open Photos →"
+published: false
 date: 2026-12-29
 last_updated: 2026-12-29
 item_id: "delete_videos"
@@ -53,7 +54,7 @@ The exact size depends on the format your iPhone records in.
 ## Delete videos
 
 1. In the **Videos** album, tap **Select**.
-2. Tap the videos you want to delete, or slide across them to select several. See [how to select multiple photos on iPhone](/guides/select-multiple-photos-iphone){:target="_self"}.
+2. Tap the videos you want to delete, or slide across them to select several. See {% include guide-link.html slug="select-multiple-photos-iphone" text="how to select multiple photos on iPhone" %}.
 3. Tap the **trash** button and confirm.
 
 Then [empty Recently Deleted](/guides/empty-recently-deleted){:target="_self"}. Until you do, the videos still use the space.
@@ -65,7 +66,7 @@ If you only want part of a long video, open it, tap **Edit**, drag the ends of t
 ## Other places videos hide
 
 - **Messages:** videos in group chats. In **Settings → General → iPhone Storage → Messages**, review large attachments.
-- **WhatsApp:** received videos saved to Photos. See [how to stop WhatsApp saving photos](/guides/stop-whatsapp-saving-photos){:target="_self"}.
+- **WhatsApp:** received videos saved to Photos. See {% include guide-link.html slug="stop-whatsapp-saving-photos" text="how to stop WhatsApp saving photos" %}.
 - **iPhone Storage suggestions:** in **Settings → General → iPhone Storage**, iOS sometimes suggests **Review Personal Videos**.
 
 ## How Swipe2delete helps

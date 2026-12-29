@@ -21,9 +21,19 @@
 			<h3 id="footer-guides">{{ ft.footer_guides | default: 'Guides' }}</h3>
 			<ul>
 				{% assign footer_guides = site.guides | sort: "date" | reverse %}
-				{% for guide in footer_guides %}
+				{% comment %}Translated guides first, so locale pages always link to their own language.{% endcomment %}
+				{% assign translated_guides = footer_guides | where: "translated", true %}
+				{% assign other_guides = footer_guides | where_exp: "g", "g.translated != true" %}
+				{% assign footer_count = 0 %}
+				{% for guide in translated_guides %}
 					{% include footer-link.html url=guide.url label=guide.short_title %}
+					{% assign footer_count = footer_count | plus: 1 %}
 				{% endfor %}
+				{% for guide in other_guides %}{% if footer_count < 6 %}
+					{% include footer-link.html url=guide.url label=guide.short_title %}
+					{% assign footer_count = footer_count | plus: 1 %}
+				{% endif %}{% endfor %}
+				<li><a href="{{ '/guides/' | relative_url }}" target="_self">{{ ft.footer_all_guides | default: 'All guides' }} →</a></li>
 			</ul>
 		</nav>
 

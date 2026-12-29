@@ -4,7 +4,7 @@ short_title: "Delete From iPhone, Not iCloud"
 description: "With iCloud Photos on, a delete on your iPhone deletes from iCloud too. Here are the three ways that actually keep a copy, and which one to pick."
 settings_url: "App-prefs:root=CASTLE"
 cta_label: "Open iCloud Settings →"
-date: 2026-12-30
+date: 2026-12-29
 last_updated: 2026-12-30
 item_id: "delete_photos_not_icloud"
 related:

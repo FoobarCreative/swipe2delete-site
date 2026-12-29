@@ -3,7 +3,7 @@ title: "How to Clean Up Your Camera Roll Fast (Without Losing Photos You Love)"
 short_title: "Clean Your Camera Roll"
 description: "A camera roll with 20,000 photos is not a one-afternoon job. Here's the month-by-month method that actually gets it done, and the app that makes it fun."
 date: 2026-07-13
-last_updated: 2026-07-13
+last_updated: 2026-12-29
 item_id: "clean_camera_roll"
 redirect_from:
   - /guides/clean-camera-roll/
@@ -24,7 +24,7 @@ That's the entire idea behind [Swipe2delete]({{ site.appstore_link | replace: 'c
 
 ### 1. Pick a month
 
-Open Swipe2delete and choose any month. Start with the current one, or knock out an old year first. Your progress per month is saved, so you can stop anytime.
+Open Swipe2delete and choose any month. Start with last month, or knock out an old year first. Your progress per month is saved, so you can stop anytime.
 
 ![Organize and clean your photos month by month](/assets/screenshot/gallery-6.webp)
 

@@ -13,6 +13,8 @@ redirect_from:
 related:
   - clean_camera_roll
   - empty_recently_deleted
+  - delete_videos
+  - recover_deleted_photos
 faq:
   - q: "What happens when iCloud storage is full?"
     a: "Your iPhone stops backing up to iCloud, new photos and videos stop uploading to iCloud Photos, iCloud Drive stops syncing new files, and iCloud Mail can't receive new messages. Nothing already in iCloud is deleted."
@@ -54,9 +56,9 @@ If you use iCloud Photos, your library syncs, so **deleting photos on your iPhon
 
 Start with the things nobody needs to keep:
 
-- **Screenshots.** Most were useful for a minute. 
-- **Videos.** One minute of 4K video can use several hundred megabytes. 
-- **Saved WhatsApp photos.** Group chats fill a camera roll quietly. 
+- **Screenshots.** Most were useful for a minute. See [how to delete screenshots on iPhone](/guides/delete-screenshots-iphone){:target="_self"}.
+- **Videos.** One minute of 4K video can use several hundred megabytes. See [how to find and delete videos](/guides/delete-videos-iphone){:target="_self"}.
+- **Saved WhatsApp photos.** Group chats fill a camera roll quietly. See [how to stop WhatsApp saving photos](/guides/stop-whatsapp-saving-photos){:target="_self"}.
 - **Everything else, one month at a time.** The [month by month method](/guides/clean-camera-roll){:target="_self"} gets a big library done in short sessions.
 
 ## 3. Empty Recently Deleted

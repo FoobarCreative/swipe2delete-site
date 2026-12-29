@@ -4,7 +4,6 @@ short_title: "Delete Photos on iPad"
 description: "Deleting photos on iPad is easy. Deleting them on iPad only is the tricky part. Here's how to do both, and how iCloud Photos decides what happens on your iPhone."
 settings_url: "photos-redirect://"
 cta_label: "Open Photos →"
-published: false
 date: 2026-12-29
 last_updated: 2026-12-29
 item_id: "delete_photos_ipad"

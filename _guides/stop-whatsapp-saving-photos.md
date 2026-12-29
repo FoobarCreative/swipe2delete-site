@@ -2,7 +2,6 @@
 title: "How to Stop WhatsApp Saving Photos to Your iPhone Camera Roll"
 short_title: "Stop WhatsApp Saving Photos"
 description: "WhatsApp can save every photo from every group chat to your iPhone. Turn it off for all chats or just one, then clear out what's already been saved."
-published: false
 date: 2026-12-29
 last_updated: 2026-12-29
 item_id: "stop_whatsapp_saving"

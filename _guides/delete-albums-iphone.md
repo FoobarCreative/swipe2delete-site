@@ -4,7 +4,6 @@ short_title: "Delete Albums"
 description: "Deleting an album on iPhone removes the album, not the photos in it. Here's how to delete albums, which ones you can't delete, and how to delete the photos too."
 settings_url: "photos-redirect://"
 cta_label: "Open Photos →"
-published: false
 date: 2026-12-29
 last_updated: 2026-12-29
 item_id: "delete_albums"

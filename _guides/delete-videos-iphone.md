@@ -4,7 +4,6 @@ short_title: "Delete Videos"
 description: "Videos use far more storage than photos. Here's how to see all your videos in one place, check how big each one is, and delete the ones you don't need."
 settings_url: "photos-redirect://"
 cta_label: "Open Photos →"
-published: false
 date: 2026-12-29
 last_updated: 2026-12-29
 item_id: "delete_videos"

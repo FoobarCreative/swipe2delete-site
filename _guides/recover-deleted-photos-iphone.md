@@ -4,7 +4,6 @@ short_title: "Recover Deleted Photos"
 description: "Deleted a photo by mistake? It's probably in Recently Deleted for 30 days. Here's how to get it back, and the honest options if more than 30 days have passed."
 settings_url: "photos-redirect://"
 cta_label: "Open Photos →"
-published: false
 date: 2026-12-29
 last_updated: 2026-12-29
 item_id: "recover_deleted_photos"

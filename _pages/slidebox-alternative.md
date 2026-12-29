@@ -7,7 +7,6 @@ description: "Looking for an app like Slidebox? 5 Slidebox alternatives for iPho
 permalink: /slidebox-alternative
 redirect_from:
   - /slidebox-alternative/
-published: false
 last_updated: 2026-12-29
 comments: false
 include_in_header: false

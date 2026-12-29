@@ -4,7 +4,6 @@ short_title: "Delete Screenshots"
 description: "Your iPhone keeps every screenshot in its own album. Here's how to find it, delete all your screenshots at once, or go through them and keep the few you need."
 settings_url: "photos-redirect://"
 cta_label: "Open Photos →"
-published: false
 date: 2026-12-29
 last_updated: 2026-12-29
 item_id: "delete_screenshots"

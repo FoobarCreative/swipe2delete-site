@@ -5,7 +5,7 @@ Ric's rule (2026-12-29): release one new guide every 2 to 3 days, top of the que
 | # | Guide | Status |
 |---|-------|--------|
 | 0 | /guides/recover-deleted-photos-iphone | published 2026-12-29 |
-| 1 | /guides/delete-photos-iphone-not-icloud | queued |
+| 1 | /guides/delete-photos-iphone-not-icloud | published 2026-12-30 |
 | 2 | /guides/delete-all-photos-iphone | queued |
 | 3 | /guides/delete-screenshots-iphone | queued |
 | 4 | /guides/select-multiple-photos-iphone | queued |
@@ -18,7 +18,7 @@ Ric's rule (2026-12-29): release one new guide every 2 to 3 days, top of the que
 ## How to publish the next one
 
 1. Take the first `queued` row. Open `_guides/<slug>.md`.
-2. Delete the `published: false` line. Set `last_updated:` (and `date:`) to today, YYYY-MM-DD.
+2. Delete the `published: false` line. Set `last_updated:` to today, YYYY-MM-DD. Set `date:` to today in UTC (`date -u +%F`): GitHub Pages builds in UTC and skips a guide whose date is in the future.
 3. Re-check every product claim against `~/Developer/Foobar/foobar-bizdev/apps/swipe2delete/product.md`. No lifetime or "pay once" copy, no trial length, no feature from the "Does NOT" list. No em or en dashes.
 4. Links to it restore themselves: live pages link to queued guides through `{% include guide-link.html slug="..." text="..." %}`, which prints plain text until the guide is published. Find the pages that now link to it: `grep -rl 'slug="<slug>"' _guides _pages`. Bump `last_updated` on those pages too.
 5. Build and check: `bundle exec jekyll build`, then confirm 0 broken internal links and that the new URL is in `_site/sitemap.xml`.

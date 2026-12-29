@@ -44,7 +44,7 @@ A separate app from FlashSoft OU, with its own website at swipephotocleaner.com.
 
 [Swipe2delete]({{ site.appstore_link | replace: 'ct=website', 'ct=roundup' }}) is built only for deleting, not organizing. It splits your library into months, shows one photo or video per card, and you swipe left to delete or right to keep. Tap the card to undo. Before anything is deleted, a review screen shows the whole month and lets you change any decision. **On This Day** brings back photos from today's date in earlier years. The Albums tab covers Screenshots, Videos, Selfies, Live Photos and your own albums.
 
-Swipe2delete is free to try: swiping is unlimited, and the free version includes a number of delete batches. Premium removes the limit and the ads. It's made by a small indie studio in Adelaide, Australia.
+Swipe2delete is free to try: swiping is unlimited, and the free version includes a number of deletes. Premium removes the limit and the ads, and you can start it with a free trial. It's made by a small indie studio in Adelaide, Australia.
 
 ## How to choose
 

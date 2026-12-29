@@ -12,7 +12,7 @@ comments: false
 include_in_header: false
 include_in_footer: false
 og_title: "Swipewipe alternatives: 6 swipe photo cleaner apps for iPhone"
-og_description: "Swipe Photo Cleaner, Slidebox, Slider, Picnic and Swipe2delete compared honestly. Including the one with a pay-once option."
+og_description: "Swipe Photo Cleaner, Slidebox, Slider, Picnic and Swipe2delete compared honestly, with what each one does differently."
 ---
 
 # Swipewipe alternatives: the best swipe photo cleaner apps for iPhone
@@ -45,11 +45,11 @@ A swipe to sort organizer with a twist: instead of deleting straight away, swipi
 
 [Swipe2delete]({{ site.appstore_link | replace: 'ct=website', 'ct=roundup' }}) does the core job the same way you'd expect: swipe left to delete, right to keep, one month at a time, with an undo button and a final review before anything is deleted. **On This Day** resurfaces photos from past years so old clutter gets dealt with too. Over 34 million photos deleted so far.
 
-The honest pitch for choosing ours: **you can pay for it once.** Swipe2delete is free to try, and Premium is available as a subscription or a single lifetime purchase. Cleaning your camera roll is an occasional job, and we don't think it should be a permanent line item on your credit card. It's also still built and supported by a small indie studio in Adelaide, Australia.
+Swipe2delete is free to try: swiping is unlimited, and the free version includes a number of deletes. Premium removes the limit and the ads, and you can start it with a free trial. What makes it different is the pace: one month at a time, with a review screen before every delete, so a big library gets done in short sessions. It's also still built and supported by a small indie studio in Adelaide, Australia.
 
 ## How to choose
 
-- **Want to pay once and be done?** Swipe2delete is the one with a lifetime purchase option.
+- **Want to work one month at a time, with a review before each delete?** Swipe2delete.
 - **Want to organize into albums while you clean?** Slidebox.
 - **Lots of big videos to clear out?** Slider.
 - **Want duplicate and similar photo tools in the same app?** Swipe Photo Cleaner.

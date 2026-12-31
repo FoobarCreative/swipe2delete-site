@@ -6,7 +6,7 @@ Ric's rule (2026-12-29): release one new guide every 2 to 3 days, top of the que
 |---|-------|--------|
 | 0 | /guides/recover-deleted-photos-iphone | published 2026-12-29 |
 | 1 | /guides/delete-photos-iphone-not-icloud | published 2026-12-30 |
-| 2 | /guides/delete-all-photos-iphone | queued |
+| 2 | /guides/delete-all-photos-iphone | published 2027-01-01 |
 | 3 | /guides/delete-screenshots-iphone | queued |
 | 4 | /guides/select-multiple-photos-iphone | queued |
 | 5 | /guides/delete-videos-iphone | queued |

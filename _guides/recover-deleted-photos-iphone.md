@@ -5,7 +5,7 @@ description: "Deleted a photo by mistake? It's probably in Recently Deleted for 
 settings_url: "photos-redirect://"
 cta_label: "Open Photos →"
 date: 2026-12-29
-last_updated: 2026-12-29
+last_updated: 2027-01-01
 item_id: "recover_deleted_photos"
 related:
   - empty_recently_deleted

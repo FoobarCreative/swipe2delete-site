@@ -5,7 +5,7 @@ description: "With iCloud Photos on, a delete on your iPhone deletes from iCloud
 settings_url: "App-prefs:root=CASTLE"
 cta_label: "Open iCloud Settings →"
 date: 2026-12-29
-last_updated: 2026-12-30
+last_updated: 2027-01-01
 item_id: "delete_photos_not_icloud"
 related:
   - delete_all_photos

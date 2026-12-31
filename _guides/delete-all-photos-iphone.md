@@ -4,9 +4,8 @@ short_title: "Delete All Photos"
 description: "There's no Delete All button in Photos, but you can still select your whole library in seconds. Back up first, then follow these steps, including what happens with iCloud."
 settings_url: "photos-redirect://"
 cta_label: "Open Photos →"
-published: false
-date: 2026-12-29
-last_updated: 2026-12-29
+date: 2026-12-31
+last_updated: 2027-01-01
 item_id: "delete_all_photos"
 related:
   - select_multiple_photos
